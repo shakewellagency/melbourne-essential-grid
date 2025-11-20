@@ -1,0 +1,9 @@
+{
+  "name": "shakewellagency/melbourne-essential-grid",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "classmap": [
+      "."
+    ]
+  }
+}
